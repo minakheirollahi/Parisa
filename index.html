@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1e8dc">
+  <title>A Little Book of You</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <script defer src="./chapters.js"></script>
+  <script defer src="./album.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="A Little Book of You, home"><span class="wordmark-icon" aria-hidden="true">♡</span> little book <i>of you</i></a>
+    <span class="edition">A BIRTHDAY KEEPSAKE <span aria-hidden="true">✳</span></span>
+  </header>
+  <main>
+    <div class="shelf">
+      <div class="book-shell">
+        <aside class="cover-note" id="cover-note" aria-hidden="true">
+          <span class="tape"></span>
+          <span class="envelope-mark">✉</span>
+          <p>Some things<br>are worth <em>keeping.</em></p>
+          <span class="note-rule"></span>
+          <span class="hand">with a whole lot of love ♡</span>
+          <span class="note-star">✧</span>
+        </aside>
+        <div id="book" aria-label="Birthday album"></div>
+      </div>
+    </div>
+    <nav class="navigation" aria-label="Album navigation">
+      <button class="nav-button" id="previous" type="button"><span aria-hidden="true">←</span><span>Previous</span></button>
+      <div class="page-status">
+        <span id="page-label" role="status" aria-live="polite">Cover</span>
+        <div class="progress-track" aria-hidden="true"><span id="reading-progress"></span></div>
+        <span class="page-count" id="page-count">1 / 14</span>
+      </div>
+      <button class="nav-button" id="next" type="button"><span>Next page</span><span aria-hidden="true">→</span></button>
+    </nav>
+    <p class="tip"><span aria-hidden="true">↔</span> Swipe, use the arrows, or turn a page corner.</p>
+    <noscript><p>This album needs JavaScript to display its pages.</p></noscript>
+  </main>
+  <audio id="audio" preload="metadata"></audio>
+</body>
+</html>
