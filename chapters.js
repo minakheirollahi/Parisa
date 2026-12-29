@@ -10,12 +10,12 @@ window.albumContent = {
     photo: { src: null, label: "Your cover photo", caption: "the birthday star" }
   },
   introduction: {
-    heading: "Dear you,",
+    heading: "Dear Parisa,",
     paragraphs: [
       "[Write a personal opening letter here. A few words about why this little book was made.]",
       "[Tell the birthday person what you hope they feel as they turn these pages.]"
     ],
-    signoff: "With love, [your name]",
+    signoff: "With love, [Mina and Minu]",
     photo: { src: null, label: "Introduction photo", caption: "a little moment to hold onto" }
   },
   chapters: [
