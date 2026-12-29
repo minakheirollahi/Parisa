@@ -8,13 +8,20 @@
   <link rel="stylesheet" href="./styles.css">
   <script defer src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
   <script defer src="./chapters.js"></script>
+  <script defer src="./offline.js"></script>
   <script defer src="./album.js"></script>
 </head>
 <body>
   <header class="masthead">
     <a class="wordmark" href="./" aria-label="A Little Book of You, home"><span class="wordmark-icon" aria-hidden="true">♡</span> little book <i>of you</i></a>
     <span class="edition">A BIRTHDAY KEEPSAKE <span aria-hidden="true">✳</span></span>
+    <button id="download" type="button" aria-label="Download album with audio for offline viewing" title="Download album with audio (.html)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+      </svg>
+    </button>
   </header>
+  <p id="download-status" role="status"></p>
   <main>
     <div class="shelf">
       <div class="book-shell">

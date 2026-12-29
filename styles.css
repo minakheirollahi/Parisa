@@ -146,3 +146,27 @@ figcaption { font-family: "Bradley Hand", "Chalkboard SE", "Segoe Print", cursiv
 }
 @media (max-width: 360px) { .edition { display: none; } .nav-button { padding: 9px; } .navigation { gap: 8px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+
+.edition { margin-left: auto; }
+#download {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-left: 12px;
+  border: 1px solid #cdb8a6;
+  border-radius: 50%;
+  background: #faf4e8;
+  color: #805456;
+}
+#download:hover { background: #ead5d1; }
+#download:disabled { cursor: progress; }
+#download-status {
+  text-align: center;
+  font-size: 14px;
+  padding: 10px 16px;
+}
+#download-status:empty { display: none; }
+@media (max-width: 450px) {
+  .edition { display: none; }
+}
